@@ -1,8 +1,5 @@
-﻿// See https://aka.ms/new-console-template for more information
-
-
-// ========== EMPLOYEE DATA ==========
-string employeeName = "Mahmoud Elsisi";
+﻿// ========== EMPLOYEE DATA ==========
+string employeeName = "Mona Adel";
 decimal basicSalary = 8000m;
 decimal grossSales = 210000m;
 decimal returnedProducts = 6000m;
@@ -36,4 +33,18 @@ else if (monthlyTarget <= 0)
 {
     isValid = false;
     errorMessage = "Error: Monthly target must be greater than zero.";
+}
+
+if (isValid)
+{
+    // ========== CALCULATIONS ==========
+    decimal netSales = grossSales - returnedProducts;
+
+    // ========== REPORT ==========
+    Console.WriteLine($"Employee Name : {employeeName}");
+    Console.WriteLine($"Net Sales     : {netSales:N2} EGP");
+}
+else
+{
+    Console.WriteLine(errorMessage);
 }
