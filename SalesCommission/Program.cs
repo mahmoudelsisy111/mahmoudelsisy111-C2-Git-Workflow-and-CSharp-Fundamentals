@@ -16,10 +16,12 @@ if (isValid)
 {
     // ========== CALCULATIONS ==========
     decimal netSales = grossSales - returnedProducts;
+    decimal targetAchievement = netSales / monthlyTarget * 100;
 
     // ========== REPORT ==========
     Console.WriteLine($"Employee Name : {employeeName}");
     Console.WriteLine($"Net Sales     : {netSales:N2} EGP");
+    Console.WriteLine($"Target Achievement : {targetAchievement:N2}%");
 }
 else
 {
